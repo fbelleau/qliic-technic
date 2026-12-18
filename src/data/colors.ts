@@ -1,0 +1,86 @@
+import type { TechnicColorDef, TechnicColorId } from '../types/technic';
+
+export const TECHNIC_COLORS: Record<TechnicColorId, TechnicColorDef> = {
+  orange: {
+    id: 'orange',
+    name: 'Orange Signal',
+    hex: '#F26419',
+    roughness: 0.24,
+    metalness: 0.04,
+    clearcoat: 0.45,
+  },
+  yellow: {
+    id: 'yellow',
+    name: 'Jaune Chantier',
+    hex: '#F4B906',
+    roughness: 0.24,
+    metalness: 0.04,
+    clearcoat: 0.45,
+  },
+  red: {
+    id: 'red',
+    name: 'Rouge Course',
+    hex: '#D62828',
+    roughness: 0.24,
+    metalness: 0.04,
+    clearcoat: 0.48,
+  },
+  blue: {
+    id: 'blue',
+    name: 'Bleu Technic',
+    hex: '#1565C0',
+    roughness: 0.26,
+    metalness: 0.05,
+    clearcoat: 0.42,
+  },
+  'dark-gray': {
+    id: 'dark-gray',
+    name: 'Gris Anthracite',
+    hex: '#4B5563',
+    roughness: 0.34,
+    metalness: 0.1,
+    clearcoat: 0.28,
+  },
+  'light-gray': {
+    id: 'light-gray',
+    name: 'Gris Technique',
+    hex: '#9CA3AF',
+    roughness: 0.3,
+    metalness: 0.14,
+    clearcoat: 0.32,
+  },
+  black: {
+    id: 'black',
+    name: 'Noir Carbone',
+    hex: '#1E2126',
+    roughness: 0.32,
+    metalness: 0.08,
+    clearcoat: 0.35,
+  },
+  white: {
+    id: 'white',
+    name: 'Blanc Technique',
+    hex: '#F3F4F6',
+    roughness: 0.24,
+    metalness: 0.02,
+    clearcoat: 0.45,
+  },
+  tan: {
+    id: 'tan',
+    name: 'Beige Engrenage',
+    hex: '#D6B889',
+    roughness: 0.34,
+    metalness: 0.04,
+    clearcoat: 0.25,
+  },
+  lime: {
+    id: 'lime',
+    name: 'Vert Acide',
+    hex: '#7CB518',
+    roughness: 0.25,
+    metalness: 0.04,
+    clearcoat: 0.42,
+  },
+};
+
+export const COLOR_LIST: TechnicColorDef[] = Object.values(TECHNIC_COLORS);

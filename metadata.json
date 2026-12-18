@@ -1,0 +1,6 @@
+{
+  "name": "Atelier Technic",
+  "description": "Plateforme de construction LEGO Technic avec catalogue de pièces, listes d'inventaire et guide 3D interactif étape par étape.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
